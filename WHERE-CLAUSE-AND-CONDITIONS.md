@@ -7,6 +7,8 @@ WHERE make = 'Honda';
 SELECT * FROM Car
 WHERE year > 2020;
 
+![image](https://github.com/user-attachments/assets/636991d4-592e-453a-80a9-5dd2d540dcdc)
+
 
 SELECT * FROM Car
 WHERE price < 15000.00;
